@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Form and Dropbown</title>
+  <style>
+  body{
+   font-family:Arial,sans-serif; 
+  }
+  .form-container{
+    background-color:#ddd;
+    padding:20px;
+    width:300px;
+  }
+  input.form-container,
+  select.form-container{
+    width:100px;
+    padding:10px;
+    margin:10px 0;
+  }
+  button .form-container{
+    background-color:green;
+    color:white;
+    padding:10px;
+    bodren:none;
+    width:100%;
+  }
+  .dropdown{
+    position:relative;
+    display:inline-block;
+    margin-top:40px;
+  }
+  .dropdtn{
+    background-color:green;
+    color:white;
+    bodren:10px;
+    cursor:pointer;
+    width:150px;
+  }
+  .dropdown-content{
+  display:none;
+position:abslute;
+background-color:#ddd;
+width:150px;
+box-shadow:0px 8px 16px rgba(0,0,0,0.2);
+z-index:1 ;    
+  }
+  a .dropbown-content{
+    color:black;
+    padding:10px;
+    text-decoration:none;
+    display:block;
+  }
+  .dropbown-cintent .dropbown:hover{
+    display:block;
+  }
+  
+  
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <label>First Name</label>
+    <input type="text" placeholder="your name...">
+    <label>Last Name</label>
+    <input type="taxt" placeholder="your last name...">
+    <label>Country</label>
+    <select>
+      <option>Australia</option>
+      <option>Jordan</option>
+      <option>USA</option>
+    </select>
+    <button type="submit">submit</button>
+  </div>
+  <div class="dropdown">
+    <button class="dropbtn">Dropdown</button>
+    <div class="dropdown-content">
+      <a href="#">Link1</a>
+      <a href="#">Link2</a>
+      <a href="#">Link3</a>
+    </div>
+    
+  </div>
+  
+  
+  
+</body>
+</html>
